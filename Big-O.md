@@ -2,7 +2,7 @@
 - Describes the worst-case scenario, or maximum execution time/maximum space used by an algorithm. 
 - Quantify the performance of the algorithm for the given input.
 
-## Some common Big O notations
+## Big O notations
 
 ### O(1) 
 **Constant Time:** The algorithm takes the same amount of time to complete, regardless of the size of the input data set.
